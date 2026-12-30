@@ -1,0 +1,81 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#080D0B" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="22dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView android:layout_width="54dp" android:layout_height="54dp"
+                android:src="@drawable/nks_logo" android:contentDescription="NKS logo"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:paddingStart="13dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="NKS MUSIC" android:textColor="#FFFFFF" android:textSize="23sp"
+                    android:textStyle="bold" android:letterSpacing="0.06"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="YOUR MUSIC. YOUR WORLD." android:textColor="#19C37D" android:textSize="10sp"
+                    android:letterSpacing="0.14"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="30dp" android:text="Good music, anytime."
+            android:textColor="#FFFFFF" android:textSize="26sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:text="Play files from your phone or stream a direct audio URL."
+            android:textColor="#9AA59F" android:textSize="14sp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="NOW PLAYING" android:textColor="#19C37D"
+            android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.16"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:background="#131C17" android:orientation="vertical"
+            android:padding="18dp">
+            <TextView android:id="@+id/songTitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Nothing playing yet"
+                android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/songSubtitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="5dp"
+                android:text="Choose a song to begin" android:textColor="#9AA59F" android:textSize="13sp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="22dp" android:gravity="center" android:orientation="horizontal">
+                <Button android:id="@+id/previousButton" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="|◀" />
+                <Button android:id="@+id/playButton" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:layout_marginHorizontal="12dp"
+                    android:text="▶ PLAY" android:textColor="#07110D" android:backgroundTint="#19C37D"/>
+                <Button android:id="@+id/nextButton" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="▶|" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="OFFLINE MUSIC" android:textColor="#FFFFFF"
+            android:textSize="16sp" android:textStyle="bold"/>
+        <Button android:id="@+id/pickFilesButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:text="＋  Choose music from phone" android:textColor="#07110D"
+            android:backgroundTint="#19C37D"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="ONLINE STREAMING" android:textColor="#FFFFFF"
+            android:textSize="16sp" android:textStyle="bold"/>
+        <EditText android:id="@+id/urlInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:hint="Paste direct MP3 / audio URL"
+            android:inputType="textUri" android:singleLine="true"
+            android:textColor="#FFFFFF" android:textColorHint="#718078"
+            android:backgroundTint="#19C37D"/>
+        <Button android:id="@+id/streamButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:text="▶  Play online URL" android:textColor="#07110D"
+            android:backgroundTint="#19C37D"/>
+
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:text="Ready to play" android:textColor="#9AA59F" android:textSize="12sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="Note: Online playback needs a direct audio-file URL. This starter app does not download or extract music from YouTube."
+            android:textColor="#718078" android:textSize="11sp"/>
+    </LinearLayout>
+</ScrollView>
